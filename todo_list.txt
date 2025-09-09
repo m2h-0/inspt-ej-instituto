@@ -1,0 +1,8 @@
+o Corrige error de campo vacío en MenuMateria - agregar()
+Cambia DAO específicos a DAO único general
+Modificar códigos a autoincrementales
+
+Crear factoría materias
+Transformar opciones menú en colecciones de objetos opciones con texto a mostrar y método ejecutar()
+Crear archivo y menú inscripción alumno-materia
+Crear archivo y menú clase y archivo Profesor
